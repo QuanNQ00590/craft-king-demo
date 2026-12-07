@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Craft King">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1114"/>
+      <stop offset="1" stop-color="#0b080a"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="0.45" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="88" fill="none" stroke="#d97706" stroke-opacity="0.55" stroke-width="6"/>
+  <path d="M256 96c74 82 128 154 128 224 0 74-58 120-128 120S128 394 128 320c0-70 54-142 128-224z" fill="url(#flame)"/>
+  <path d="M256 214c34 44 58 82 58 122 0 40-26 66-58 66s-58-26-58-66c0-40 24-78 58-122z" fill="url(#inner)"/>
+  <circle cx="256" cy="356" r="30" fill="#7c2d12" opacity="0.85"/>
+  <text x="256" y="482" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#fcd34d" letter-spacing="10">CRAFT KING</text>
+</svg>

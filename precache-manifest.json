@@ -1,0 +1,31 @@
+{
+  "version": "1.5.0",
+  "files": [
+    "/",
+    "/index.html",
+    "/manifest.webmanifest",
+    "/icon.svg",
+    "/icons/icon-192.png",
+    "/icons/icon-512.png",
+    "/icons/apple-touch-icon.png",
+    "/assets/audio/anvil.ogg",
+    "/assets/audio/click.ogg",
+    "/assets/audio/close.ogg",
+    "/assets/audio/coin.ogg",
+    "/assets/audio/draw.ogg",
+    "/assets/audio/fail.ogg",
+    "/assets/audio/hammer.ogg",
+    "/assets/audio/hover.ogg",
+    "/assets/audio/open.ogg",
+    "/assets/audio/whoosh.ogg",
+    "/assets/index-B667kzhG.css",
+    "/assets/vendor-NAgxP0fZ.js",
+    "/assets/spine-BA3zQnPW.js",
+    "/assets/index-C1Pj0YNF-pages.js",
+    "/assets/CodexModal-BU3CFk7D.js",
+    "/assets/ShopModal-h6Rz7Pfy.js",
+    "/assets/SeasonModal-CHMALDeL.js",
+    "/assets/GuideModal-BiY_N8GB.js",
+    "/assets/SettingsModal-CVoWzycS.js"
+  ]
+}
